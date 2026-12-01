@@ -168,14 +168,14 @@ URLs their homepages link to, and the time taken to parse the files themselves.
      -
    * - Matching performance
      -
-     - -75%
+     - -76%
      - -83%
      - -98%
    * - Parsing performance
      -
      - -71%
-     - +32%
-     - +54%
+     - +34%
+     - +61%
 
 .. comparison-table-end
 
